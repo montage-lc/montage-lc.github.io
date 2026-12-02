@@ -4,7 +4,7 @@ window.CONTENU = {
   "metier": "Monteur vidéo / Motion designer",
   "annee": "2026",
   "titreOnglet": "{nom} — monteur vidéo et motion designer à distance",
-  "description": "Monteur vidéo à distance pour youtubeurs, créateurs, marques et agences : montage, motion design, sound design, sous-titres. Trois montages à voir, dont un avant / après, contact direct.",
+  "description": "Monteur vidéo à distance pour youtubeurs, créateurs, marques et agences : montage, motion design, sound design, sous-titres. Quatre montages à voir, dont un avant / après et une vidéo TikTok, contact direct.",
   "appelHaut": "Un projet vidéo ? Écrivez-moi ↓",
   "appelFixe": "Me contacter",
   "identite": [
@@ -43,6 +43,14 @@ window.CONTENU = {
         "texte": "Un plan fixe, 1 min 40 de rush : j’en ai tiré 45 secondes où chaque phrase déclenche sa scène. Décors, effets, interface, clones. Comparez avec le rush brut."
       }
     },
+    "marwan": {
+      "titre": "Vidéo TikTok",
+      "tag": "@raisin_off",
+      "chaine": "https://www.tiktok.com/@raisin_off",
+      "sous": "format vertical, voix off, archives",
+      "duree": "1:31",
+      "credit": "Montage, motion design, sound design, sous-titres, étalonnage : {nom}"
+    },
     "femz": {
       "titre": "Intro YouTube",
       "tag": "Femz [APEX]",
@@ -72,5 +80,5 @@ window.CONTENU = {
     "discord": ""
   },
   "aVenir": "Coordonnées à venir",
-  "credits": "Images et musiques des films : © leurs auteurs · rushs et éléments graphiques de l’intro : Femz [APEX] · rush du montage Tibo : Tibo InShape · musique du montage Tibo : « Final Battle of the Dark Wizards », Kevin MacLeod (incompetech.com), CC BY 4.0 · images Wikimedia Commons : Rjcastillo et Marcomogollon (CC BY-SA 4.0), daryl_mitchell (CC BY-SA 2.0), Tim (CC BY 2.0) · vidéos Mixkit et Pexels · quelques plans de Dubaï générés par IA · sons « Canon DOS D30 (no focus).wav » par FreqMan et « camera_shutter.wav » par reinsamba, CC BY 4.0 · illustrations générées par IA à partir de mes photos."
+  "credits": "Images et musiques des films : © leurs auteurs · rushs et éléments graphiques de l’intro : Femz [APEX] · vidéos, photos et voix de la vidéo TikTok : Marouane (@raisin_off) · rush du montage Tibo : Tibo InShape · musique du montage Tibo : « Final Battle of the Dark Wizards », Kevin MacLeod (incompetech.com), CC BY 4.0 · images Wikimedia Commons : Rjcastillo et Marcomogollon (CC BY-SA 4.0), daryl_mitchell (CC BY-SA 2.0), Tim (CC BY 2.0) · vidéos Mixkit et Pexels · quelques plans de Dubaï et la musique de la partie centrale de la vidéo TikTok générés par IA · sons « Canon DOS D30 (no focus).wav » par FreqMan et « camera_shutter.wav » par reinsamba, CC BY 4.0 · illustrations générées par IA à partir de mes photos."
 };
